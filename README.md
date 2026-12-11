@@ -5,9 +5,9 @@ genome collection: species, collection year, country, MLST and quality flag for 
 
 One folder per ATB version:
 
-| folder | ATB version | genomes |
-|---|---|---|
-| [`202408/`](202408/) | release 0.2 + incremental 2024-08 | 2,440,377 |
+| folder | ATB version | genomes (all) | genomes (HQ only) |
+|---|---|---|---|
+| [`202408/`](202408/) | release 0.2 + incremental 2024-08 | 2,440,377 | 2,346,079 |
 
 ## Usage
 
@@ -19,7 +19,8 @@ jupyter lab atb_metadata.ipynb
 ```
 
 **Just want the table?** Download
-[`202408/output/atb202408_metadata.tsv.gz`](202408/output/atb202408_metadata.tsv.gz).
+[`202408/output/atb202408_metadata.tsv.gz`](202408/output/atb202408_metadata.tsv.gz) (all genomes) or
+[`202408/output/atb202408_metadata.hq.tsv.gz`](202408/output/atb202408_metadata.hq.tsv.gz) (high-quality genomes only).
 Columns: `genome`, `species`, `year`, `country`, `mlst`, `hq`.
 
 The notebook shows how it was made: downloading ATB's files, cleaning them, manual curation and
