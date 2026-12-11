@@ -1,0 +1,8 @@
+name: atb-metadata
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - curl          # downloads the ATB files
+  - jupyterlab    # runs the notebook
+  - pandas        # inspects the final table
